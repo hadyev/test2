@@ -1,0 +1,18 @@
+#parent {
+    display: grid;
+    place-items: center start;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: repeat(2, 1fr);
+    width: 400px;
+    height: 200px;
+    grid-gap: 10px;
+    padding: 10px;
+    border: 1px solid  red;
+}
+
+#parent > div {
+    grid-gap: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid green;
+}
